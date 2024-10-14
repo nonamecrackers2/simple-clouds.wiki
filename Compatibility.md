@@ -1,5 +1,3 @@
-# Compatibility
-
 For the 1.20.1 version of Simple Clouds, it is highly recommended to use  [Embeddium](https://stackedit.io/LINK)  for an extra performance boost. For 1.21+, please use  [Sodium](https://stackedit.io/LINK).
 
 ## Shaders
