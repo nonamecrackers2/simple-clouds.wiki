@@ -8,6 +8,8 @@ Simple Clouds has very bare-bones compatibility with Oculus/Iris. While the clou
 
 During private BETA testing, compatibility with Distant Horizons was something that was brought up and is definitely something I want to look into. Please be aware that current versions of the mod do not support Distant Horizons.
 
+Please note that using Distant Horizons will cause normal vanilla clouds to disappear. You will have to turns cloud off in the options menu to fix this problem.
+
 ## GPUs
 
 Since Simple Clouds uses compute shaders, your GPU must support OpenGL 4.3 or above. Most GPUs support 4.3 but it doesn’t necessarily mean it can run Simple Clouds efficiently.
