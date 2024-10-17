@@ -1,5 +1,9 @@
 For the 1.20.1 version of Simple Clouds, it is highly recommended to use  [Embeddium](https://modrinth.com/mod/embeddium)  for an extra performance boost. For 1.21+, please use  [Sodium](https://modrinth.com/mod/sodium).
 
+## OptiFine
+
+Please do not use OptiFine. OptiFine is NOT compatible, and compatibility will not be made to work with it. Please instead use Sodium/Embeddium and the various suite of mods offered that bring back OptiFine features.
+
 ## Shaders
 
 Simple Clouds has very bare-bones compatibility with Oculus/Iris. While the clouds render with shaders enabled, please be aware they are not affected by effects implemented by shaders, such as custom lightning and shadows. Compatibility may be looked into for the future.
