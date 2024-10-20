@@ -23,3 +23,7 @@ If you’re having issues with Simple Clouds loading, please open an issue.
 ### Note for Intel® (U)HD Graphics users:
 
 Intel® (U)HD Graphics chips may fail to load Simple Clouds due to (what I assume are) driver bugs. Older driver versions may work, but please be aware that performance may not be optimal.
+
+### Note for Apple Mac users:
+
+Some M1-M2 chips may not work since they don't support OpenGL 4.3+. Please see this issue for more information: https://github.com/nonamecrackers2/simple-clouds/issues/14
