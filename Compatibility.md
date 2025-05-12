@@ -10,9 +10,7 @@ Simple Clouds has very bare-bones compatibility with Oculus/Iris. While the clou
 
 ## [Distant Horizons](https://modrinth.com/mod/distanthorizons)
 
-During private BETA testing, compatibility with Distant Horizons was something that was brought up and is definitely something I want to look into. Please be aware that current versions of the mod do not support Distant Horizons.
-
-Please note that using Distant Horizons will cause normal vanilla clouds to disappear. You will have to turns cloud off in the options menu to fix this problem.
+As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, however not with shaders.
 
 ## GPUs
 
@@ -24,6 +22,16 @@ If you’re having issues with Simple Clouds loading, please open an issue.
 
 Intel® (U)HD Graphics chips may fail to load Simple Clouds due to (what I assume are) driver bugs. Older driver versions may work, but please be aware that performance may not be optimal.
 
+### Note for AMD users:
+
+Some AMD GPU drivers may cause half the sky to render black or something similar. Try downgrading your drivers. This is a known issue and it may hopefully be fixed in the near future.
+
 ### Note for Apple Mac users:
 
 Some M1-M2 chips may not work since they don't support OpenGL 4.3+. Please see this issue for more information: https://github.com/nonamecrackers2/simple-clouds/issues/14
+
+## Other Mods
+
+### Block of Sky
+
+[Block of Sky](https://www.curseforge.com/minecraft/mc-mods/block-of-sky) is not compatible with Simple Clouds.
