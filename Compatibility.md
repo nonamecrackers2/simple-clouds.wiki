@@ -8,6 +8,8 @@ Please do not use OptiFine. OptiFine is NOT compatible, and compatibility will n
 
 Simple Clouds has very bare-bones compatibility with Oculus/Iris. While the clouds render with shaders enabled, please be aware they are not affected by effects implemented by shaders, such as custom lightning and shadows. Compatibility may be looked into for the future.
 
+Shaders are not supported when using Distant Horizons.
+
 ## [Distant Horizons](https://modrinth.com/mod/distanthorizons)
 
 As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, however not with shaders.
@@ -15,6 +17,8 @@ As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, howeve
 ## GPUs
 
 Since Simple Clouds uses compute shaders, your GPU must support OpenGL 4.3 or above. Most GPUs support 4.3 but it doesn’t necessarily mean it can run Simple Clouds efficiently.
+
+MacOS does not support Simple Clouds, as they are stuck on OpenGL 4.1
 
 If you’re having issues with Simple Clouds loading, please open an issue.
 
@@ -24,11 +28,11 @@ Intel® (U)HD Graphics chips may fail to load Simple Clouds due to (what I assum
 
 ### Note for AMD users:
 
-Some AMD GPU drivers may cause half the sky to render black or something similar. Try downgrading your drivers. This is a known issue and it may hopefully be fixed in the near future.
+Some AMD GPU drivers may cause half the sky to render black or something similar. Try downgrading your drivers.
 
 ### Note for Apple Mac users:
 
-Some M1-M2 chips may not work since they don't support OpenGL 4.3+. Please see this issue for more information: https://github.com/nonamecrackers2/simple-clouds/issues/14
+MacOS does not support OpenGL 4.3+, and so it is incompatible with Simple Clouds. Please see this issue for more information: https://github.com/nonamecrackers2/simple-clouds/issues/14
 
 ## Other Mods
 
