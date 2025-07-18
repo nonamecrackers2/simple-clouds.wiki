@@ -15,7 +15,7 @@ There are a few prerequisites before you can begin to create and add your own cl
 - Familiarity with creating and editing [data/resource packs](https://minecraft.fandom.com/wiki/Data_pack)
 - Knowledge of JSON syntax/formatting
 
-Feel free to download this example data pack and use it as a starting point. TODO!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+Feel free to download this [example data pack](https://github.com/user-attachments/files/21323678/Example.Clouds.Datapack.zip) and use it as a starting point.
 
 ### Data packs vs. resource packs
 
