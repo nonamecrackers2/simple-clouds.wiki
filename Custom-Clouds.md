@@ -23,7 +23,7 @@ Custom clouds can be loaded both in data packs and resource packs. However, clou
 
 If you want your clouds to appear on dedicated servers with Simple Clouds installed and on singleplayer worlds, you will want to use data packs. **In this context, the mod loads cloud types from a data pack, and sends them to connected clients for rendering.**
 
-However, if you want your clouds to appear on a client-side only context (i.e. when a user joins a multiplayer server that DOES NOT have Simple Clouds installed), the mod loads all cloud types from a resource pack directly on the client-side, no syncing with the server.
+However, if you want your clouds to appear on a client-side only context (i.e. when a user joins a multiplayer server that DOES NOT have Simple Clouds installed), then you will want to use a resource pack. The mod loads all cloud types from a resource pack directly on the client-side, no syncing is done with the server.
 
 If you are making a mod and want to add custom cloud types, you can use built-in data generators to include your cloud types in both the data and assets (resource packs) directories for maximum compatibility (see "Modding" below).
 
