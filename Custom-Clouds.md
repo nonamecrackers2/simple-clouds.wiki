@@ -33,7 +33,7 @@ If you are not making a mod but instead a standalone data/resource pack, choosin
 
 In Simple Clouds, clouds are generated on the GPU using layers, or octaves, of simplex noise. The world is split up into a grid of noise values. Where a cell in the grid has a noise value that is positive, a cube is generated. Where a cell has a noise value that is negative, no cube is generated. When the entire grid has been evaluated, it creates a cloud mesh and gives the appearance of clouds. Each noise layer can be stretched in space, moved, offset, multiplied, etc. and each layer is added on to previous ones. This customization and stacking of layers enables unique shapes for your custom cloud type, which is stored in a cloud type JSON file, and shared with the GPU for generation in-game.
 
-## Creating custom clouds
+## Creating Custom Clouds
 
 Simple Clouds has a built-in cloud editor that lets you customize each noise layer and other related settings. This editor can then export a JSON file you can use in your data/resource pack to load in-game as a custom cloud type.
 
