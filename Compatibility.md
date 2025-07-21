@@ -18,6 +18,14 @@ As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, howeve
 
 In 1.21.1 0.6.3 version of Simple Clouds, the Create mod can cause the clouds to render strangely. Use ``/flywheel backend flywheel:off`` to fix this temporarily. A proper fix will be coming in a future update.
 
+## Serene Seasons
+
+Simple Clouds does not have integrated compatibility with Serene Seasons yet
+
+## Pretty/Particle Rain
+
+Simple Clouds is compatible with Pretty/Particle Rain as of version 0.7.2
+
 ## GPUs
 
 Since Simple Clouds uses compute shaders, your GPU must support OpenGL 4.3 or above. Most GPUs support 4.3 but it doesn’t necessarily mean it can run Simple Clouds efficiently.
