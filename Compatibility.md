@@ -12,27 +12,31 @@ Shaders are not supported when using Distant Horizons.
 
 ## [Distant Horizons](https://modrinth.com/mod/distanthorizons)
 
-As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, however not with shaders.
+As of the 0.7 release, Simple Clouds is compatible with Distant Horizons, however not with shader mods like Oculus/Iris. The game will not launch and you will receive an error screen. Shader support is something for later down the line.
 
 ## [Create](https://www.curseforge.com/minecraft/mc-mods/create)
 
-In 1.21.1 0.6.3 version of Simple Clouds, the Create mod can cause the clouds to render strangely. Use ``/flywheel backend flywheel:off`` to fix this temporarily. A proper fix will be coming in a future update.
+In the 1.21.1 0.6.3 version of Simple Clouds, the Create mod can cause the clouds to render strangely. Use ``/flywheel backend flywheel:off`` to fix this temporarily. This issue is fixed in the 0.7 version of Simple Clouds.
 
 ## Serene Seasons
 
-Simple Clouds does not have integrated compatibility with Serene Seasons yet
+Simple Clouds does not have integrated compatibility with Serene Seasons yet.
 
 ## Pretty/Particle Rain
 
-Simple Clouds is compatible with Pretty/Particle Rain as of version 0.7.2
+Simple Clouds is compatible with Pretty/Particle Rain as of version 0.7.2.
 
 ## GPUs
 
 Since Simple Clouds uses compute shaders, your GPU must support OpenGL 4.3 or above. Most GPUs support 4.3 but it doesn’t necessarily mean it can run Simple Clouds efficiently.
 
-MacOS does not support Simple Clouds, as they are stuck on OpenGL 4.1
+MacOS does not support Simple Clouds, as graphic adapters are stuck on OpenGL 4.1. See note below.
 
 If you’re having issues with Simple Clouds loading, please open an issue.
+
+## Vulkan
+
+Mods replacing the rendering backend with Vulkan are currently not compatible.
 
 ### Note for Intel® (U)HD Graphics users:
 
@@ -40,7 +44,9 @@ Intel® (U)HD Graphics chips may fail to load Simple Clouds due to (what I assum
 
 ### Note for AMD users:
 
-Some AMD GPU drivers may cause half the sky to render black or something similar. Try downgrading your drivers.
+Some AMD GPU drivers may cause half the sky to render black, clouds to disappear, and/or something similar. A fix for some is downgrading drivers.
+
+While most AMD GPUs should work, certain system configurations can cause issues, which are not fully studied yet.
 
 ### Note for Apple Mac users:
 
